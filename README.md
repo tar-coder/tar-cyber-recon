@@ -109,3 +109,8 @@ MIT License အောက်တွင် ဖြန့်ဝေထားပါသ�
 
 ---
 *Cybersecurity အသိုင်းအဝိုင်းအတွက် 💻 နှင့် ☕ တို့ဖြင့် ဖန်တီးထားပါသည်။*
+
+### Screenshot
+
+img width="1080" height="2340" alt="Screenshot_2026-12-04-14-13-30-053_com termux" src="https://github.com/user-attachments/assets/e4a6d076-5746-40af-8577-484c0d259f82" />
+
